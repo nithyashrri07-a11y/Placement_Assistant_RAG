@@ -1,0 +1,35 @@
+JAVA COLLECTIONS FRAMEWORK
+
+The Java Collections Framework is used to store and
+manage groups of objects.
+
+Main types of collections:
+
+1. List:
+A List stores elements in an ordered sequence.
+It allows duplicate elements.
+Examples: ArrayList, LinkedList.
+
+2. Set:
+A Set stores unique elements.
+It does not allow duplicate elements.
+Examples: HashSet, TreeSet.
+
+3. Queue:
+A Queue generally follows the First In First Out (FIFO)
+principle.
+Examples: PriorityQueue, LinkedList.
+
+4. Map:
+A Map stores data in key-value pairs.
+Keys must be unique.
+Examples: HashMap, TreeMap.
+
+COLLECTIONS INTERVIEW QUESTIONS:
+
+1. What is the Java Collections Framework?
+2. What is the difference between List and Set?
+3. What is an ArrayList?
+4. What is a HashSet?
+5. What is a HashMap?
+6. What is the difference between ArrayList and LinkedList?

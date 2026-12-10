@@ -1,0 +1,42 @@
+JAVA MULTITHREADING
+
+Multithreading is a Java feature that allows multiple
+threads to execute concurrently within a program.
+
+Thread:
+A thread is a lightweight unit of execution.
+
+Advantages:
+
+1. Better CPU utilization.
+2. Improved application responsiveness.
+3. Concurrent execution of tasks.
+
+Ways to create threads:
+
+1. Extending the Thread class.
+2. Implementing the Runnable interface.
+
+Thread Life Cycle:
+
+1. New
+2. Runnable
+3. Blocked
+4. Waiting
+5. Timed Waiting
+6. Terminated
+
+Important methods:
+
+start() - Starts a thread.
+run() - Contains the thread's execution logic.
+sleep() - Pauses a thread temporarily.
+join() - Waits for another thread to finish.
+
+INTERVIEW QUESTIONS:
+
+1. What is multithreading?
+2. What is a thread?
+3. What is the difference between Thread and Runnable?
+4. Explain the thread life cycle.
+5. What is synchronization?

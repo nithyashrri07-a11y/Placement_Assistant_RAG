@@ -1,0 +1,47 @@
+JAVA EXCEPTION HANDLING
+
+Exception handling is used to handle runtime errors
+and maintain the normal execution of a program.
+
+Important keywords:
+
+1. try:
+Contains code that may generate an exception.
+
+2. catch:
+Handles the exception.
+
+3. finally:
+Executes whether an exception occurs or not,
+subject to normal program termination.
+
+4. throw:
+Used to explicitly throw an exception.
+
+5. throws:
+Declares exceptions that a method may throw.
+
+Types of exceptions:
+
+1. Checked Exceptions
+2. Unchecked Exceptions
+
+Example:
+
+try {
+    int result = 10 / 0;
+}
+catch (ArithmeticException e) {
+    System.out.println("Cannot divide by zero");
+}
+finally {
+    System.out.println("Program completed");
+}
+
+INTERVIEW QUESTIONS:
+
+1. What is exception handling?
+2. Difference between checked and unchecked exceptions?
+3. What is try-catch?
+4. What is finally?
+5. Difference between throw and throws?

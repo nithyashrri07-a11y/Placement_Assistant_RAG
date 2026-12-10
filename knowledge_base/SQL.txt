@@ -1,0 +1,60 @@
+SQL BASICS
+
+SQL stands for Structured Query Language.
+
+It is used to communicate with relational databases.
+
+Important SQL commands:
+
+1. CREATE:
+Creates a database or table.
+
+2. INSERT:
+Adds records into a table.
+
+3. SELECT:
+Retrieves records from a table.
+
+4. UPDATE:
+Modifies existing records.
+
+5. DELETE:
+Deletes records.
+
+Types of SQL commands:
+
+1. DDL - Data Definition Language.
+2. DML - Data Manipulation Language.
+3. DQL - Data Query Language.
+4. DCL - Data Control Language.
+5. TCL - Transaction Control Language.
+
+Important concepts:
+
+Primary Key:
+Uniquely identifies each record in a table.
+
+Foreign Key:
+Creates a relationship between tables.
+
+JOIN:
+Combines records from two or more tables.
+
+INTERVIEW QUESTIONS:
+
+1. What is SQL?
+2. What is a primary key?
+3. What is a foreign key?
+4. Difference between DELETE and DROP?
+5. What is a JOIN?
+6. What is the difference between WHERE and HAVING?
+Difference between DELETE, TRUNCATE, and DROP:
+
+1. DELETE:
+Deletes selected records or all records from a table. It is a DML command.
+
+2. TRUNCATE:
+Removes all records from a table but keeps the table structure. It is a DDL command.
+
+3. DROP:
+Deletes the entire table, including its structure and data. It is a DDL command.

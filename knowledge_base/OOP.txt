@@ -1,0 +1,40 @@
+OBJECT-ORIENTED PROGRAMMING (OOP)
+
+OOP stands for Object-Oriented Programming.
+
+It is a programming approach based on classes and objects.
+
+The four main principles of OOP are:
+
+1. Encapsulation:
+Encapsulation means wrapping data and methods together
+inside a single class. It helps protect data.
+
+2. Inheritance:
+Inheritance allows one class to acquire the properties
+and methods of another class.
+
+3. Polymorphism:
+Polymorphism means one method or operation can behave
+in different ways depending on the situation.
+
+4. Abstraction:
+Abstraction means hiding implementation details and
+showing only essential features to the user.
+
+Class:
+A class is a blueprint used to create objects.
+
+Object:
+An object is an instance of a class.
+
+Example:
+A Car is a class. A particular BMW car is an object.
+
+OOP INTERVIEW QUESTIONS:
+
+1. What is OOP?
+2. Explain the four principles of OOP.
+3. What is the difference between a class and an object?
+4. What is inheritance?
+5. What is polymorphism?
